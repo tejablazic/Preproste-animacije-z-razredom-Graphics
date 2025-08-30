@@ -1,0 +1,9 @@
+C:\Users\Teja\Desktop\Tehnična tema\premikanjeCrte\premikanjeCrte\bin\Debug\premikanjeCrte.exe.config
+C:\Users\Teja\Desktop\Tehnična tema\premikanjeCrte\premikanjeCrte\bin\Debug\premikanjeCrte.exe
+C:\Users\Teja\Desktop\Tehnična tema\premikanjeCrte\premikanjeCrte\bin\Debug\premikanjeCrte.pdb
+C:\Users\Teja\Desktop\Tehnična tema\premikanjeCrte\premikanjeCrte\obj\Debug\premikanjeCrte.csproj.AssemblyReference.cache
+C:\Users\Teja\Desktop\Tehnična tema\premikanjeCrte\premikanjeCrte\obj\Debug\premikanjeCrte.Properties.Resources.resources
+C:\Users\Teja\Desktop\Tehnična tema\premikanjeCrte\premikanjeCrte\obj\Debug\premikanjeCrte.csproj.GenerateResource.cache
+C:\Users\Teja\Desktop\Tehnična tema\premikanjeCrte\premikanjeCrte\obj\Debug\premikanjeCrte.csproj.CoreCompileInputs.cache
+C:\Users\Teja\Desktop\Tehnična tema\premikanjeCrte\premikanjeCrte\obj\Debug\premikanjeCrte.exe
+C:\Users\Teja\Desktop\Tehnična tema\premikanjeCrte\premikanjeCrte\obj\Debug\premikanjeCrte.pdb

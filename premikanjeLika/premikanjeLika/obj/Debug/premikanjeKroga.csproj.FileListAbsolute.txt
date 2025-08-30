@@ -1,0 +1,10 @@
+C:\Users\Teja\Desktop\Tehnična tema\premikanjeLika\premikanjeLika\obj\Debug\premikanjeKroga.csproj.AssemblyReference.cache
+C:\Users\Teja\Desktop\Tehnična tema\premikanjeLika\premikanjeLika\obj\Debug\premikanjeKroga.PKOkno.resources
+C:\Users\Teja\Desktop\Tehnična tema\premikanjeLika\premikanjeLika\obj\Debug\premikanjeLika.Properties.Resources.resources
+C:\Users\Teja\Desktop\Tehnična tema\premikanjeLika\premikanjeLika\obj\Debug\premikanjeKroga.csproj.GenerateResource.cache
+C:\Users\Teja\Desktop\Tehnična tema\premikanjeLika\premikanjeLika\obj\Debug\premikanjeKroga.csproj.CoreCompileInputs.cache
+C:\Users\Teja\Desktop\Tehnična tema\premikanjeLika\premikanjeLika\obj\Debug\premikanjeLika.exe
+C:\Users\Teja\Desktop\Tehnična tema\premikanjeLika\premikanjeLika\obj\Debug\premikanjeLika.pdb
+C:\Users\Teja\Desktop\Tehnična tema\premikanjeLika\premikanjeLika\bin\Debug\premikanjeLika.exe.config
+C:\Users\Teja\Desktop\Tehnična tema\premikanjeLika\premikanjeLika\bin\Debug\premikanjeLika.exe
+C:\Users\Teja\Desktop\Tehnična tema\premikanjeLika\premikanjeLika\bin\Debug\premikanjeLika.pdb

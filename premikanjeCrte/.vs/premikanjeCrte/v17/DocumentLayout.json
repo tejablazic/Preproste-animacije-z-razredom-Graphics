@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Teja\\Desktop\\Tehni\u010Dna tema\\premikanjeCrte\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{251E6379-0009-4427-B1C5-F78016BFF9AE}|premikanjeCrte\\premikanjeCrte.csproj|c:\\users\\teja\\desktop\\tehni\u010Dna tema\\premikanjecrte\\premikanjecrte\\pcokno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{251E6379-0009-4427-B1C5-F78016BFF9AE}|premikanjeCrte\\premikanjeCrte.csproj|solutionrelative:premikanjecrte\\pcokno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{251E6379-0009-4427-B1C5-F78016BFF9AE}|premikanjeCrte\\premikanjeCrte.csproj|C:\\Users\\Teja\\Desktop\\Tehni\u010Dna tema\\premikanjeCrte\\premikanjecrte\\pcokno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{251E6379-0009-4427-B1C5-F78016BFF9AE}|premikanjeCrte\\premikanjeCrte.csproj|solutionrelative:premikanjecrte\\pcokno.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{251E6379-0009-4427-B1C5-F78016BFF9AE}|premikanjeCrte\\premikanjeCrte.csproj|C:\\Users\\Teja\\Desktop\\Tehni\u010Dna tema\\premikanjeCrte\\premikanjecrte\\pcprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{251E6379-0009-4427-B1C5-F78016BFF9AE}|premikanjeCrte\\premikanjeCrte.csproj|solutionrelative:premikanjecrte\\pcprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{251E6379-0009-4427-B1C5-F78016BFF9AE}|premikanjeCrte\\premikanjeCrte.csproj|C:\\Users\\Teja\\Desktop\\Tehni\u010Dna tema\\premikanjeCrte\\premikanjecrte\\pcokno.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{251E6379-0009-4427-B1C5-F78016BFF9AE}|premikanjeCrte\\premikanjeCrte.csproj|solutionrelative:premikanjecrte\\pcokno.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "PCOkno.cs",
+              "DocumentMoniker": "C:\\Users\\Teja\\Desktop\\Tehni\u010Dna tema\\premikanjeCrte\\premikanjeCrte\\PCOkno.cs",
+              "RelativeDocumentMoniker": "premikanjeCrte\\PCOkno.cs",
+              "ToolTip": "C:\\Users\\Teja\\Desktop\\Tehni\u010Dna tema\\premikanjeCrte\\premikanjeCrte\\PCOkno.cs",
+              "RelativeToolTip": "premikanjeCrte\\PCOkno.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABoAAAArAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-19T21:57:06.422Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "PCProgram.cs",
+              "DocumentMoniker": "C:\\Users\\Teja\\Desktop\\Tehni\u010Dna tema\\premikanjeCrte\\premikanjeCrte\\PCProgram.cs",
+              "RelativeDocumentMoniker": "premikanjeCrte\\PCProgram.cs",
+              "ToolTip": "C:\\Users\\Teja\\Desktop\\Tehni\u010Dna tema\\premikanjeCrte\\premikanjeCrte\\PCProgram.cs",
+              "RelativeToolTip": "premikanjeCrte\\PCProgram.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-19T21:56:56.289Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PCOkno.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Teja\\Desktop\\Tehni\u010Dna tema\\premikanjeCrte\\premikanjeCrte\\PCOkno.Designer.cs",
+              "RelativeDocumentMoniker": "premikanjeCrte\\PCOkno.Designer.cs",
+              "ToolTip": "C:\\Users\\Teja\\Desktop\\Tehni\u010Dna tema\\premikanjeCrte\\premikanjeCrte\\PCOkno.Designer.cs",
+              "RelativeToolTip": "premikanjeCrte\\PCOkno.Designer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-19T21:56:48.683Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "PCOkno.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Teja\\Desktop\\Tehni\u010Dna tema\\premikanjeCrte\\premikanjeCrte\\PCOkno.cs",
+              "RelativeDocumentMoniker": "premikanjeCrte\\PCOkno.cs",
+              "ToolTip": "C:\\Users\\Teja\\Desktop\\Tehni\u010Dna tema\\premikanjeCrte\\premikanjeCrte\\PCOkno.cs [Design]",
+              "RelativeToolTip": "premikanjeCrte\\PCOkno.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-05-19T21:55:32.668Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
